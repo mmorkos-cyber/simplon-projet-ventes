@@ -1,0 +1,8 @@
+Dans le cadre de ce projet, j'ai analyser les ventes d'une PME sur une période de 20 jours à l'aide de requêtes SQL et de visualisations réalisées en python.
+
+L'analyse montre que le produit A est le plus performant, à la fois en volume de ventes et en chiffres d'affaires. Il représente la plus grande part des quantités vendues et génères également le revenue le plus élevé.
+Le produit B se positionne en deuxième place avec des résultats intermédiaires, tandis que le produit C est le moins performant, tant en volume qu'en chiffre d'affaires.
+
+Concernant la répartition géographiques, la région Sud représente environ 52,5% des ventes, contre 47,5% pour le Nord, ce qui indique une légère domination du Sud en termes de volume.
+
+Ces résultats montrent que le produit A constitue un levier majeur de performance pour l'entreprise. Il pourait ètre pertinent de renforcer sa mise en avant commerciale. A l'inverse, le produit C présente des performances plus faibles, ce qui pourrait nécessiter une réflexion stratégique(promotion ou amélioration du produit).
